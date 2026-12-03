@@ -18,7 +18,7 @@ Building intelligent, autonomous and production-ready AI systems.
 
 ## 👨‍💻 About Me
 
-I'm an AI Engineer focused on building intelligent applications and production-oriented AI systems using Python, Large Language Models, Agentic AI and Retrieval-Augmented Generation.
+I'm an AI Engineer focused on building intelligent applications and production-oriented AI systems using Python, Large Language Models, Agentic AI - Retrieval-Augmented Generation and LLM Finetuning.
 
 My interests go beyond basic LLM integrations. I enjoy engineering systems that can reason, retrieve knowledge, interact with tools, collaborate through multiple agents and execute complex workflows.
 
@@ -27,6 +27,7 @@ My interests go beyond basic LLM integrations. I enjoy engineering systems that 
 - Agentic AI and multi-agent orchestration
 - LangGraph-based stateful agent architectures
 - Enterprise RAG and knowledge retrieval systems
+- LLM Fine Tuning
 - Real-time voice AI and conversational agents
 - LLM observability, telemetry and evaluation
 - AI safety, guardrails and responsible AI
@@ -40,6 +41,7 @@ My interests go beyond basic LLM integrations. I enjoy engineering systems that 
 <img src="https://img.shields.io/badge/LlamaIndex-6B46C1?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Agno-111827?style=for-the-badge" />
 <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" />
+ 
 </p>
 
 ## 🤖 Generative AI & LLM Engineering
