@@ -52,6 +52,23 @@ My interests go beyond basic LLM integrations. I enjoy engineering systems that 
 <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM_Finetuning-7C3AED?style=for-the-badge" />
+</p>
+
+## ⚡ Unsloth — Efficient LLM Finetuning
+
+Efficient fine-tuning of open-source LLMs using parameter-efficient adapters and quantized training.
+
+- **LoRA:** Updates a small set of trainable adapter weights instead of all model parameters, reducing memory use and preserving the base model.
+- **QLoRA:** Combines 4-bit quantized base weights with LoRA adapters, enabling large-model fine-tuning with lower GPU memory requirements.
+- **Unsloth:** Accelerates LoRA/QLoRA training and memory efficiency, while supporting Hugging Face model exports and common chat templates.
+- **Best practices:** Train with clean instruction-response data, low-rank adapters (for example, r=16), suitable learning rates, regular validation, and merge adapters only for deployment-ready checkpoints.
+
+<p>
+<img src="https://img.shields.io/badge/Unsloth-FF6B35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LoRA-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/QLoRA-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
 ## 📚 RAG & Vector Search
