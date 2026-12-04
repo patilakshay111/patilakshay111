@@ -9,6 +9,7 @@ Building intelligent, autonomous and production-ready AI systems.
 <p>
 <a href="https://github.com/patilakshay111"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
 <a href="https://github.com/patilakshay111?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge&logo=github" /></a>
+<a href="https://queryme-akshay.vercel.app/"><img src="https://img.shields.io/badge/QueryMe-Live_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome" /></a>
 
 </p>
 
@@ -159,6 +160,12 @@ Technologies of interest:
 ## 🚀 Featured Projects
 
 ### Existing Projects
+
+**0. QueryMe — Live Interactive AI Portfolio**
+
+Ask anything about my work — career, RAG systems, trading automation — answered by a Gemini-powered assistant grounded in real repos. Next.js + Vercel AI SDK + auto-synced GitHub data.
+
+[![Live Site](https://img.shields.io/badge/Live_Site-Visit-6C63FF?style=for-the-badge&logo=googlechrome)](https://queryme-akshay.vercel.app/) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/QueryMe)
 
 **1. Polymarket Prediction & Trading Bot**
 
