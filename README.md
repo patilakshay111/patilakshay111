@@ -167,30 +167,35 @@ Ask anything about my work — career, RAG systems, trading automation — answe
 
 [![Live Site](https://img.shields.io/badge/Live_Site-Visit-6C63FF?style=for-the-badge&logo=googlechrome)](https://queryme-akshay.vercel.app/) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/QueryMe)
 
-**1. Polymarket Prediction & Trading Bot**
+**1. RetrieverOS Lite**
 
-Automated prediction-market trading, market scanning, signal generation, risk management and execution workflows.
+Private single-user RAG with FAISS + BM25 hybrid retrieval, grounded citations, document OCR, and a FastAPI + React stack.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/polymarket-prediction)
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/RetrieverOS-hybrid-RAG-lite-edition)
 
-**2. NSE Sector Heatmap**
+**2. Unsloth LLM Fine-tuning**
+
+Fine-tune Llama 3.2 3B with Unsloth QLoRA, including local training, inference, and GGUF export.
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/Unsloth-finetune_LLM_QLoRA)
+
+**3. DocHealer**
+
+A self-healing technical documentation GitHub Action that detects stale docs and generates fix pull requests.
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/dochealer)
+
+**4. ModelDeck AI Influencer**
+
+AI model studio for creating image and video content with consistent characters, a node-graph canvas, and an MCP endpoint.
+
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/Modeldeck-Ai-Influencer)
+
+**5. NSE Sector Heatmap**
 
 Sector-wise market performance visualization for the Indian stock market.
 
 [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/NSE-Sector-heatmap)
-
-### AI Engineering Portfolio — Building Next
-
-Projects focused on production AI engineering:
-
-| Project | Engineering Focus |
-|---|---|
-| Low-Latency Voice Agent | WebRTC, streaming STT/TTS, VAD |
-| Enterprise RAG Framework | Hybrid retrieval, reranking, ACL |
-| LLM Observability Platform | OpenTelemetry, tracing, metrics |
-| AI Guardrails Gateway | Security, validation, PII |
-| Agent Evaluation Framework | RAGAS, DeepEval, regression tests |
-| Multi-Agent Orchestrator | LangGraph, MCP, HITL |
 
 
 
