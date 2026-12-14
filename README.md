@@ -206,7 +206,8 @@ AI model studio for creating image and video content with consistent characters,
 
 Sector-wise market performance visualization for the Indian stock market.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/NSE-Sector-heatmap)
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-19E58C?style=for-the-badge&logo=render)](https://nse-sector-heatmap-dashboard.onrender.com/)
+[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/NSE-Sector-heatmap-Dashboard)
 
 
 
