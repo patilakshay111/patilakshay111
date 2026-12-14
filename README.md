@@ -38,15 +38,11 @@ My interests go beyond basic LLM integrations. I enjoy engineering systems that 
 
 **Credit-Linked Program in Data Science**
 
-Completed participation in **3 out of 3 courses** under the joint initiative of the National Skill Development Corporation (NSDC) and Daksh Gurukul, Indian Institute of Technology Guwahati.
+Completed  **DS and AI courses** under the joint initiative of the National Skill Development Corporation (NSDC), Indian Institute of Technology Guwahati.
 
 <p>
 <img src="https://img.shields.io/badge/IIT_Guwahati-Data_Science-1D4ED8?style=for-the-badge" />
 <img src="https://img.shields.io/badge/NSDC-Credit_Linked_Program-2563EB?style=for-the-badge" />
-</p>
-
-<p align="center">
-<img src="assets/iit-guwahati-data-science-certificate.png" alt="IIT Guwahati and NSDC Data Science certificate" width="700" />
 </p>
 
 ## 🧠 AI & Agentic AI Stack
