@@ -200,6 +200,7 @@ A self-healing technical documentation GitHub Action that detects stale docs and
 
 AI model studio for creating image and video content with consistent characters, a node-graph canvas, and an MCP endpoint.
 
+[![Live Site](https://img.shields.io/badge/Live_Site-Visit-6C63FF?style=for-the-badge&logo=render)](https://modeldeck-ai-influencer.onrender.com/)
 [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/Modeldeck-Ai-Influencer)
 
 **5. NSE Sector Heatmap**
