@@ -188,13 +188,13 @@ Private single-user RAG with FAISS + BM25 hybrid retrieval, grounded citations, 
 
 Fine-tune Llama 3.2 3B with Unsloth QLoRA, including local training, inference, and GGUF export.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/Unsloth-finetune_LLM_QLoRA)
+[![Live Site](https://img.shields.io/badge/Live_Site-Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/patilakshay111/Unsloth-finetune_LLM_QLoRA/blob/main/unsloth_finetuning.ipynb) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/Unsloth-finetune_LLM_QLoRA)
 
 **3. DocHealer**
 
 A self-healing technical documentation GitHub Action that detects stale docs and generates fix pull requests.
 
-[![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/dochealer)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-DocHealer-181717?style=for-the-badge&logo=github)](https://github.com/marketplace/actions/dochealer) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/dochealer)
 
 **4. ModelDeck AI Influencer**
 
