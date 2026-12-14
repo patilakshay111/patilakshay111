@@ -15,6 +15,8 @@ Building intelligent, autonomous and production-ready AI systems.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3" width="100%" />
 
+**Live / Deployed:** [QueryMe](https://queryme-akshay.vercel.app/) • [ModelDeck AI Influencer](https://modeldeck-ai-influencer.onrender.com/) • [NSE Sector Heatmap](https://nse-sector-heatmap-dashboard.onrender.com/) • [DocHealer](https://github.com/marketplace/actions/dochealer) • [Unsloth Fine-tuning](https://colab.research.google.com/github/patilakshay111/Unsloth-finetune_LLM_QLoRA/blob/master/unsloth_finetuning.ipynb)
+
 </div>
 
 ## 👨‍💻 About Me
