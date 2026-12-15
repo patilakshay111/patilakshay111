@@ -15,7 +15,7 @@ Building intelligent, autonomous and production-ready AI systems.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=3" width="100%" />
 
-**Live / Deployed:** [QueryMe](https://queryme-akshay.vercel.app/) • [ModelDeck AI Influencer](https://modeldeck-ai-influencer.onrender.com/) • [NSE Sector Heatmap](https://nse-sector-heatmap-dashboard.onrender.com/) • [DocHealer](https://github.com/marketplace/actions/dochealer) • [Unsloth Fine-tuning](https://colab.research.google.com/github/patilakshay111/Unsloth-finetune_LLM_QLoRA/blob/master/unsloth_finetuning.ipynb)
+**Live / Deployed:** [QueryMe](https://queryme-akshay.vercel.app/) • [ModelDeck AI Influencer](https://modeldeck-ai-influencer.onrender.com/) • [NSE Sector Heatmap](https://nse-sector-heatmap-dashboard.onrender.com/) • [ZeroColdStart](https://github.com/patilakshay111/zero-cold-start) • [DocHealer](https://github.com/marketplace/actions/dochealer) • [Unsloth Fine-tuning](https://colab.research.google.com/github/patilakshay111/Unsloth-finetune_LLM_QLoRA/blob/master/unsloth_finetuning.ipynb)
 
 </div>
 
@@ -211,6 +211,12 @@ Sector-wise market performance visualization for the Indian stock market.
 
 [![Live Site](https://img.shields.io/badge/Live_Site-Visit-6C63FF?style=for-the-badge&logo=render)](https://nse-sector-heatmap-dashboard.onrender.com/)
 [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/NSE-Sector-heatmap-Dashboard)
+
+**6. ZeroColdStart**
+
+Keep free-tier apps awake — ping unlimited URLs on a schedule so Render, Railway, Fly.io and Koyeb apps never sleep. Reusable GitHub Action plus one-click template repos with live uptime reports, fanned out every 5 minutes by a central GitHub App scheduler.
+
+[![Use the Action](https://img.shields.io/badge/ZeroColdStart-Action-16A34A?style=for-the-badge&logo=githubactions)](https://github.com/patilakshay111/zero-cold-start) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/zero-cold-start-template)
 
 
 
