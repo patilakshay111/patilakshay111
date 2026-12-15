@@ -216,7 +216,7 @@ Sector-wise market performance visualization for the Indian stock market.
 
 Keep free-tier apps awake — ping unlimited URLs on a schedule so Render, Railway, Fly.io and Koyeb apps never sleep. Reusable GitHub Action plus one-click template repos with live uptime reports, fanned out every 5 minutes by a central GitHub App scheduler.
 
-[![Use the Action](https://img.shields.io/badge/ZeroColdStart-Action-16A34A?style=for-the-badge&logo=githubactions)](https://github.com/patilakshay111/zero-cold-start) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/zero-cold-start-template)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-ZeroColdStart-181717?style=for-the-badge&logo=github)](https://github.com/marketplace/actions/zerocoldstart) [![Repository](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/patilakshay111/zero-cold-start-template)
 
 
 
